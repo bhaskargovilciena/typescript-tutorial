@@ -1,0 +1,1 @@
+we use tsc command to compile the .ts file, convert it to .js file and then run it using node command.
